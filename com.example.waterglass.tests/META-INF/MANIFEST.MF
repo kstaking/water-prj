@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Water Glass Tests
+Bundle-SymbolicName: com.example.waterglass.tests
+Bundle-Version: 1.0.0.qualifier
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Require-Bundle: org.junit,
+ org.eclipse.core.runtime,
+ com.example.waterglass.core
+Automatic-Module-Name: com.example.waterglass.tests

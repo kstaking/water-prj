@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <feature url="features/com.example.waterglass.feature_1.0.0.qualifier.jar"
+            id="com.example.waterglass.feature"
+            version="1.0.0.qualifier">
+      <category name="com.example.waterglass.category"/>
+   </feature>
+
+   <category-def name="com.example.waterglass.category" label="Water Glass"/>
+</site>

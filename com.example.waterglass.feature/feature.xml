@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="com.example.waterglass.feature"
+      label="Water Glass Feature"
+      version="1.0.0.qualifier"
+      provider-name="Example">
+
+   <description>
+      A simple Eclipse RCP application with a clickable animated water glass.
+   </description>
+
+   <plugin
+         id="com.example.waterglass.core"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="com.example.waterglass.app"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+</feature>

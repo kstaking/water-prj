@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?pde version="3.5"?>
+<product name="Water Glass"
+         uid="com.example.waterglass.app.product"
+         id="com.example.waterglass.app.product"
+         application="com.example.waterglass.app.application"
+         version="1.0.0.qualifier"
+         useFeatures="true"
+         includeLaunchers="true">
+   <configIni use="default"/>
+   <launcherArgs>
+      <programArgs/>
+      <vmArgs>-Xms256m
+-Xmx512m</vmArgs>
+      <vmArgsMac>-XstartOnFirstThread</vmArgsMac>
+   </launcherArgs>
+   <features>
+      <feature id="com.example.waterglass.feature" version="1.0.0.qualifier"/>
+   </features>
+   <configurations>
+      <plugin id="org.eclipse.core.runtime" autoStart="true" startLevel="0"/>
+   </configurations>
+</product>

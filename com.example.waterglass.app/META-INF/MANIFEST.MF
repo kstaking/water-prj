@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Water Glass Application
+Bundle-SymbolicName: com.example.waterglass.app;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Bundle-Activator: com.example.waterglass.app.Activator
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Automatic-Module-Name: com.example.waterglass.app
+Require-Bundle: org.eclipse.core.runtime,
+ org.eclipse.ui,
+ org.eclipse.ui.workbench,
+ org.eclipse.jface,
+ org.eclipse.equinox.app,
+ org.eclipse.swt,
+ com.example.waterglass.core
+Bundle-ActivationPolicy: lazy
+Export-Package: com.example.waterglass.app

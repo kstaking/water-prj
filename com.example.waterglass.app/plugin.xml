@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         id="application"
+         point="org.eclipse.core.runtime.applications">
+      <application
+            visible="true">
+         <run
+               class="com.example.waterglass.app.Application">
+         </run>
+      </application>
+   </extension>
+   <extension
+         point="org.eclipse.ui.perspectives">
+      <perspective
+            class="com.example.waterglass.app.Perspective"
+            id="com.example.waterglass.app.perspective"
+            name="Water Glass">
+      </perspective>
+   </extension>
+   <extension
+         point="org.eclipse.ui.views">
+      <view
+            allowMultiple="false"
+            category="com.example.waterglass.app"
+            class="com.example.waterglass.app.GlassView"
+            id="com.example.waterglass.app.views.glass"
+            name="Glass">
+      </view>
+   </extension>
+   <extension
+         id="product"
+         point="org.eclipse.core.runtime.products">
+      <product
+            application="com.example.waterglass.app.application"
+            name="Water Glass">
+         <property
+               name="appName"
+               value="Water Glass">
+         </property>
+      </product>
+   </extension>
+</plugin>
